@@ -1,10 +1,11 @@
-class Solution(object):
+class Solution:
     def twoSum(self, nums, target):
-        seen={}
-        for i,num in enumerate(nums):
-            complement=target-num
+        seen = {}
 
-            if complement in seen:
-                return [seen[complement],i]
-            
-            seen[num]=i
+        for i in range(len(nums)):
+            required = target - nums[i]
+
+            if required in seen:
+                return [seen[required], i]
+
+            seen[nums[i]] = i
