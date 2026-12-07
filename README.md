@@ -11,6 +11,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1122-relative-sort-array](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/1122-relative-sort-array) |
 ## Math
 |  |
@@ -42,10 +43,15 @@
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1859-sorting-the-sentence](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/1859-sorting-the-sentence) |
 ## Database
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0175-combine-two-tables) |
 | [0181-employees-earning-more-than-their-managers](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0181-employees-earning-more-than-their-managers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
