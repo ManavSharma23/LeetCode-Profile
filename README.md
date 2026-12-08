@@ -16,6 +16,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0009-palindrome-number) |
 ## Two Pointers
 |  |
@@ -54,4 +55,12 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0003-longest-substring-without-repeating-characters) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ManavSharma23/LeetCode-Profile/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
